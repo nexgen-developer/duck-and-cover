@@ -190,7 +190,6 @@
         "image_YkHTEB": {
           "type": "image",
           "name": "30th Nov - Cyber",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/DAC-CYBER-WEEK-DESKTOP_49c077c2-f855-4afb-8b13-a733e38636ca.jpg",
             "mobile_image": "shopify://shop_images/DAC-CYBER-WEEK-MOBILE.jpg",
@@ -238,6 +237,7 @@
         "image_QnEAey": {
           "type": "image",
           "name": "23rd Nov - BF Week",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/DAC-BF-WEEK-DESKTOP_dd813457-c901-44c0-b89e-0903b3c223f7.jpg",
             "mobile_image": "shopify://shop_images/DAC-BF-WEEK-MOBILE_520c6868-2fc2-4008-9c30-bf539a937f68.jpg",
