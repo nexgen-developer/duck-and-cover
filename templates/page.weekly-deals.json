@@ -85,7 +85,6 @@
       "block_order": [
         "template--16854807609594__25bcb4cf-3aa4-4cb5-b78f-4074368db4a6-image-1"
       ],
-      "disabled": true,
       "custom_css": [
         ".text {font-size: 18px; padding-top: 3px;}"
       ],
@@ -201,7 +200,8 @@
         "block_arrows_color": "",
         "block_arrows_border": "",
         "lookbook_style": "1"
-      }
+      },
+      "disabled": true
     },
     "weekly_deal_3WRYJq": {
       "type": "weekly-deal",
@@ -233,16 +233,15 @@
     },
     "weekly_deal_MJpb7p": {
       "type": "weekly-deal",
-      "disabled": true,
       "name": "Elix Jeans",
       "settings": {
         "image": "shopify://shop_images/DAC-ELIX-TILE.gif",
         "title": "ELIX JEANS",
-        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£18.90</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£18</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
         "button1": "Get Deal",
         "url": "shopify://collections/elix-jean",
-        "CustomCode": "ELIXDEAL",
-        "description": "Upgrade your denim rotation with Elix straight leg jeans for just £18.90! A timeless fit that works with anything. Use code ELIXDEAL at checkout - don’t miss out!"
+        "CustomCode": "JEANOFFER",
+        "description": "Fresh denim for less! Grab the Elix Jeans for just £18 and give your wardrobe an easy upgrade. Use code JEANOFFER at checkout."
       }
     },
     "weekly_deal_pmhwQp": {
@@ -440,6 +439,46 @@
         "block_arrows_border": "",
         "lookbook_style": "1"
       }
+    },
+    "weekly_deal_JXpkmF": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "Loungewear",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile.gif",
+        "title": "LOUNGEWEAR SETS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£15.48</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "https://www.duckandcover.co.uk/collections/loungewear",
+        "CustomCode": "LOUNGEDEAL",
+        "description": "Get cosy for less! Shop selected loungewear sets for just **£15.48** with code **LOUNGEDEAL**. Your new off-duty favourites are calling."
+      }
+    },
+    "weekly_deal_N4cMTQ": {
+      "type": "weekly-deal",
+      "name": "Merchell Tracksuit",
+      "settings": {
+        "image": "shopify://shop_images/DAC-BF-merchell-TILE_935dcb07-5f63-4a68-bed9-cf76639b3701.gif",
+        "title": "MERCHELL TRACKSUIT",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£24.50</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/merchell-jog-set",
+        "CustomCode": "TRACKSUITOFFER",
+        "description": "Get your off-duty look sorted with the Merchell Tracksuit for just £24.50! Perfect for laid-back days, comfy fits and everyday style. Use code TRACKSUITOFFER at checkout to grab this deal."
+      }
+    },
+    "weekly_deal_ztBcLz": {
+      "type": "weekly-deal",
+      "name": "7PK Boxers",
+      "settings": {
+        "image": "shopify://shop_images/DAC-BF-BOXER-TILE_4148af94-fb29-4790-9ae1-be3935ab39ee.gif",
+        "title": "7PK BOXERS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£16.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/duck-and-cover-7pk-boxers",
+        "CustomCode": "BOXEROFFER",
+        "description": "Stock up on everyday essentials with 7PK Anvilli Boxers for just £16.99! That's a fresh pair for every day of the week, all for one great price. Use code BOXEROFFER at checkout to grab the deal!"
+      }
     }
   },
   "order": [
@@ -447,9 +486,12 @@
     "main",
     "25bcb4cf-3aa4-4cb5-b78f-4074368db4a6",
     "halo_slideshow_dGbBwi",
+    "weekly_deal_JXpkmF",
+    "weekly_deal_N4cMTQ",
+    "weekly_deal_MJpb7p",
+    "weekly_deal_ztBcLz",
     "weekly_deal_3WRYJq",
     "weekly_deal_pQnLwx",
-    "weekly_deal_MJpb7p",
     "weekly_deal_pmhwQp",
     "halo_slideshow_ntNC8f",
     "weekly_deal_BiMg4P",
