@@ -442,7 +442,7 @@
           "blocks": {}
         },
         "wiser_ai_upsell_cross_sell_wiser_fbt_Lq3hgD": {
-          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_fbt/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_fbt/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         }
       },
@@ -493,7 +493,7 @@
         "sale_badge_color": "#ffffff",
         "show_code_price": true,
         "code_hide_vendors": "Mystery",
-        "signup_percent": 30,
+        "signup_percent": 25,
         "best_price_label": "Best price"
       }
     },
@@ -566,13 +566,13 @@
       "type": "apps",
       "blocks": {
         "wiser_featured": {
-          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_featured/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_featured/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {
             "collection": ""
           }
         },
         "wiser_recent": {
-          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         }
       },
