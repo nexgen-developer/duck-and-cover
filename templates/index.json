@@ -246,7 +246,7 @@
             "text": "",
             "btn": "2",
             "btn_text": "",
-            "link": "shopify://collections/new-in",
+            "link": "shopify://collections/christmas-gifts",
             "container_content": "1570",
             "position": "right",
             "alignment": "left",
@@ -1431,15 +1431,15 @@
       "type": "apps",
       "blocks": {
         "adb716b0-f6ce-4dac-b39e-48cfaf6bd1b5": {
-          "type": "shopify://apps/wiser-ai-upsell-cross-sell/blocks/wiser_browsing/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_browsing/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         },
         "97b2dfad-59ed-45b7-9549-1d2ceeb83560": {
-          "type": "shopify://apps/wiser-ai-upsell-cross-sell/blocks/wiser_newarrivals/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_newarrivals/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         },
         "5857a8f4-96de-4d4f-b7e9-ace36a9f269e": {
-          "type": "shopify://apps/wiser-ai-upsell-cross-sell/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-upsell-cross-sell/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         }
       },
