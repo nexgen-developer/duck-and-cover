@@ -1591,7 +1591,7 @@
               "banner_title_1": "",
               "banner_text_1": "",
               "banner_url_1": "shopify://pages/weekly-deals",
-              "show_banner_2": true,
+              "show_banner_2": false,
               "banner_2": "shopify://shop_images/DAC-BF-SIGN-UP-NAV.jpg",
               "banner_title_2": "",
               "banner_text_2": "",
