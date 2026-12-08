@@ -205,7 +205,6 @@
     },
     "weekly_deal_JXpkmF": {
       "type": "weekly-deal",
-      "disabled": true,
       "name": "Loungewear",
       "settings": {
         "image": "shopify://shop_images/Duck-And-Cover-Tile.gif",
