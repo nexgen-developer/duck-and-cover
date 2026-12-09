@@ -275,10 +275,10 @@
       "settings": {
         "image": "shopify://shop_images/DAC-SS24-Weekly-Deals-jean-tile_8218869a-c419-4e20-b5f5-ea5a393667d7.jpg",
         "title": "30% OFF JEANS",
-        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">FROM £20</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">FROM £21</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
         "button1": "Get Deal",
-        "url": "shopify://products/sherborn-bundle",
-        "CustomCode": "NO CODE NEEDED",
+        "url": "shopify://collections/all-jeans",
+        "CustomCode": "DENIM30",
         "description": "30% OFF Jeans! Upgrade your denim for less with 30% OFF selected jeans. Use code DENIM30 at checkout and save!"
       }
     },
