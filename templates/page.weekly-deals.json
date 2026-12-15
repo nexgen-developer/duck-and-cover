@@ -208,6 +208,19 @@
       "name": "Loungewear",
       "settings": {
         "image": "shopify://shop_images/Duck-And-Cover-Tile.gif",
+        "title": "2PK BOXERS AND 3PK SOCKS BUNDLE",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£8.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://products/2pk-boxer-3pk-sock-bundle",
+        "CustomCode": "NO CODE NEEDED",
+        "description": "Stock up on the essentials. Grab a 2pk of boxers and a 3pk of socks for just £8.99, no code needed."
+      }
+    },
+    "weekly_deal_G78BRt": {
+      "type": "weekly-deal",
+      "name": "Loungewear",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile.gif",
         "title": "LOUNGEWEAR SETS",
         "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£15.48</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
         "button1": "Get Deal",
@@ -456,6 +469,7 @@
     "25bcb4cf-3aa4-4cb5-b78f-4074368db4a6",
     "halo_slideshow_dGbBwi",
     "weekly_deal_JXpkmF",
+    "weekly_deal_G78BRt",
     "weekly_deal_N4cMTQ",
     "weekly_deal_MJpb7p",
     "weekly_deal_ztBcLz",
