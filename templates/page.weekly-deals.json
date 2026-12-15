@@ -207,7 +207,7 @@
       "type": "weekly-deal",
       "name": "Loungewear",
       "settings": {
-        "image": "shopify://shop_images/Duck-And-Cover-Tile.gif",
+        "image": "shopify://shop_images/WEEKLY_DEALS_-_Tile.jpg",
         "title": "2PK BOXERS AND 3PK SOCKS BUNDLE",
         "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£8.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
         "button1": "Get Deal",
