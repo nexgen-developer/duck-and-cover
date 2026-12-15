@@ -124,10 +124,10 @@
           "type": "dac-clearance",
           "settings": {
             "heading": "Clearance",
-            "text": "This is the lowest price on our site - no further discounts can be used with this product.",
+            "text": "",
             "special_tags": "VendorSpecialOffer",
             "special_heading": "Special Offer",
-            "special_text": "This is the lowest price on our site - no further discounts can be used with this product.",
+            "special_text": "",
             "hidden_note": "Hidden on this product because it isn't tagged as clearance.",
             "background": "#f4f4f4",
             "heading_color": "#222222",
@@ -442,7 +442,7 @@
           "blocks": {}
         },
         "wiser_ai_upsell_cross_sell_wiser_fbt_Lq3hgD": {
-          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_fbt/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-upsells/blocks/wiser_fbt/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         }
       },
@@ -566,13 +566,13 @@
       "type": "apps",
       "blocks": {
         "wiser_featured": {
-          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_featured/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-upsells/blocks/wiser_featured/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {
             "collection": ""
           }
         },
         "wiser_recent": {
-          "type": "shopify://apps/wiser-ai-search-upsell-app/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
+          "type": "shopify://apps/wiser-ai-upsells/blocks/wiser_recent/3f966edc-9a4a-465c-a4df-436d2a39160d",
           "settings": {}
         }
       },
