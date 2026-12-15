@@ -49,7 +49,9 @@
             "index": 2,
             "title": "Step 2",
             "products": [
-              "raphous-socks-3pk-assorted"
+              "raphous-socks-3pk-assorted",
+              "bilkons-socks-3pk-assorted",
+              "drenor-socks-3pk-assorted"
             ],
             "hide_linked_products": true,
             "desktop_number_of_cols": 2,
