@@ -15,8 +15,8 @@
         "banner-1": {
           "type": "banner",
           "settings": {
-            "background_image": "shopify://shop_images/DAC-UNDERWEAR-BUNDLE-DESKTOP-BANNER.jpg",
-            "mobile_image": "shopify://shop_images/DAC-UNDERWEAR-BUNDLE-MOBILE-BANNER.jpg",
+            "background_image": "shopify://shop_images/Duck-And-Cover-Bundle_Banner-Desktop.jpg",
+            "mobile_image": "shopify://shop_images/Duck-And-Cover-Bundle_Banner-Mobile.jpg",
             "title": "",
             "text": "",
             "text_alignment": "center",
@@ -33,8 +33,8 @@
             "index": 1,
             "title": "Step 1",
             "products": [
-              "anvilli-boxers-7pk-black",
-              "anvilli-boxers-7pk-multi"
+              "salton-boxers-2pk-black-white",
+              "galton-boxers-2pk-green-blue"
             ],
             "hide_linked_products": true,
             "desktop_number_of_cols": 3,
@@ -49,9 +49,7 @@
             "index": 2,
             "title": "Step 2",
             "products": [
-              "fubel-trainer-socks-5pk-black",
-              "juble-sports-socks-5pk-assorted",
-              "oclate-sports-socks-5pk-assorted"
+              "raphous-socks-3pk-assorted"
             ],
             "hide_linked_products": true,
             "desktop_number_of_cols": 3,
