@@ -51,7 +51,7 @@
             "products": [
               "raphous-socks-3pk-assorted"
             ],
-            "hide_linked_products": false,
+            "hide_linked_products": true,
             "desktop_number_of_cols": 2,
             "mobile_number_of_cols": 2,
             "margin_bottom_desktop": 0,
