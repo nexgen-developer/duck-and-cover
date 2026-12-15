@@ -3,6 +3,11 @@
   if row_index == 0
     assign open = true
   endif
+  if block.settings.expand_on_load == 'open'
+    assign open = true
+  elsif block.settings.expand_on_load == 'closed'
+    assign open = false
+  endif
 %}
 
 <div

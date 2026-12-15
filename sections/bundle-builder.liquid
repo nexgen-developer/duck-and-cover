@@ -245,6 +245,18 @@
             "default": "Step 1: "
           },
           {
+            "type": "select",
+            "id": "expand_on_load",
+            "label": "Expanded on load",
+            "info": "Default opens the first step and leaves the later steps closed.",
+            "options": [
+              { "value": "default", "label": "Default" },
+              { "value": "open", "label": "Open" },
+              { "value": "closed", "label": "Closed" }
+            ],
+            "default": "default"
+          },
+          {
             "type": "product_list",
             "id": "products",
             "label": "Products"
