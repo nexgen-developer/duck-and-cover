@@ -205,6 +205,20 @@
     },
     "weekly_deal_JXpkmF": {
       "type": "weekly-deal",
+      "disabled": true,
+      "name": "5th Jan - Shemmy Two Quilted Jacket",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_d0491a8a-e8f5-4c0f-92bc-65dbe9893791.gif",
+        "title": "SHEMMY TWO QUILTED JACKET",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£29.40</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/shemmy-two-jacket",
+        "CustomCode": "SHEMMYDEAL",
+        "description": "Layer up for less this winter with the Shemmy Two Quilted Jacket. Now just £29.40 with code SHEMMYDEAL. Available in Dark Olive. Navy, Denim Blue, Black and Orange."
+      }
+    },
+    "weekly_deal_UzKrDd": {
+      "type": "weekly-deal",
       "name": "Loungewear",
       "settings": {
         "image": "shopify://shop_images/WEEKLY_DEALS_-_Tile.jpg",
@@ -469,6 +483,7 @@
     "25bcb4cf-3aa4-4cb5-b78f-4074368db4a6",
     "halo_slideshow_dGbBwi",
     "weekly_deal_JXpkmF",
+    "weekly_deal_UzKrDd",
     "weekly_deal_G78BRt",
     "weekly_deal_N4cMTQ",
     "weekly_deal_MJpb7p",
