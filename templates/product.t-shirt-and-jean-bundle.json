@@ -31,6 +31,7 @@
           "settings": {
             "index": 1,
             "title": "Step 1",
+            "expand_on_load": "default",
             "products": [
               "tatick-t-shirt-light-olive",
               "topfield-t-shirt-black",
@@ -54,6 +55,7 @@
           "settings": {
             "index": 2,
             "title": "Step 2",
+            "expand_on_load": "open",
             "products": [
               "overburg-slimmer-fit-jeans-black",
               "overburg-slimmer-fit-jeans-dark-wash",

@@ -32,6 +32,7 @@
           "settings": {
             "index": 1,
             "title": "Step 1",
+            "expand_on_load": "default",
             "products": [
               "salton-boxers-2pk-black-white",
               "galton-boxers-2pk-green-blue"
@@ -48,6 +49,7 @@
           "settings": {
             "index": 2,
             "title": "Step 2",
+            "expand_on_load": "open",
             "products": [
               "raphous-socks-3pk-assorted",
               "bilkons-socks-3pk-assorted",

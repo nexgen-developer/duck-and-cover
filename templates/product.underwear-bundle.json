@@ -32,6 +32,7 @@
           "settings": {
             "index": 1,
             "title": "Step 1",
+            "expand_on_load": "default",
             "products": [
               "anvilli-boxers-7pk-black",
               "anvilli-boxers-7pk-multi"
@@ -48,6 +49,7 @@
           "settings": {
             "index": 2,
             "title": "Step 2",
+            "expand_on_load": "open",
             "products": [
               "fubel-trainer-socks-5pk-black",
               "juble-sports-socks-5pk-assorted",
