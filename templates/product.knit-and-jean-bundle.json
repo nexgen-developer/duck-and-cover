@@ -32,6 +32,7 @@
           "settings": {
             "index": 1,
             "title": "Step 1",
+            "expand_on_load": "default",
             "products": [
               "potenza-1-4-zip-knit-stone",
               "consenza-crew-knit-black",
@@ -57,6 +58,7 @@
           "settings": {
             "index": 2,
             "title": "Step 2",
+            "expand_on_load": "open",
             "products": [
               "overburg-tapered-jeans-black",
               "overburg-tapered-jeans-mid-wash",
