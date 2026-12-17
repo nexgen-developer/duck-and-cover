@@ -206,6 +206,48 @@
     "weekly_deal_JXpkmF": {
       "type": "weekly-deal",
       "disabled": true,
+      "name": "23rd Feb- Demtare 5pk T-Shirts",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_6.gif",
+        "title": "5PK T-SHIRTS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£20.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://products/demtare-t-shirt-5pk-assorted",
+        "CustomCode": "5PKTEEDEAL",
+        "description": "The Demtare 5 Pack T-Shirts are now just £20.99. Save 16% with code 5PKTEEDEAL."
+      }
+    },
+    "weekly_deal_BmACRt": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "16th Feb- Merchell Jog Set",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_5.gif",
+        "title": "MERCHELL JOG SET",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£24.50</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/merchell-jog-set",
+        "CustomCode": "TRACKSUITDEAL",
+        "description": "The  Merchell Jog Set for just £24.50 across all colourways. Save 50% on the original price of £49 with code TRACKSUITDEAL."
+      }
+    },
+    "weekly_deal_Rtdiiq": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "9th Feb- Wrentham Polo",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_4.gif",
+        "title": "WRENTHAM POLO",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£8.75</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/wrentham-polo",
+        "CustomCode": "POLODEAL",
+        "description": "The Wrentham Polo is now just £8.75 across all colourways. Save 65% with code POLODEAL."
+      }
+    },
+    "weekly_deal_P7YXCx": {
+      "type": "weekly-deal",
+      "disabled": true,
       "name": "2nd Feb- Anvilli 7pk Boxers",
       "settings": {
         "image": "shopify://shop_images/Duck-And-Cover-Tile_3.gif",
@@ -539,6 +581,9 @@
     "25bcb4cf-3aa4-4cb5-b78f-4074368db4a6",
     "halo_slideshow_dGbBwi",
     "weekly_deal_JXpkmF",
+    "weekly_deal_BmACRt",
+    "weekly_deal_Rtdiiq",
+    "weekly_deal_P7YXCx",
     "weekly_deal_9RXaCH",
     "weekly_deal_xk9FpM",
     "weekly_deal_XBMhid",
