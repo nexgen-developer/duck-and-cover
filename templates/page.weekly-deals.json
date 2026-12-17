@@ -206,6 +206,62 @@
     "weekly_deal_JXpkmF": {
       "type": "weekly-deal",
       "disabled": true,
+      "name": "2nd Feb- Anvilli 7pk Boxers",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_3.gif",
+        "title": "VALENTINE'S 7PK BOXERS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£16.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/duck-and-cover-7pk-boxers",
+        "CustomCode": "7PKBOXER",
+        "description": "Give your everyday essentials some love this Valentine's Day with the Anvilli 7 Pack Boxers. Available in Black and Multi for just £16.99, saving you 54% with code 7PKBOXER."
+      }
+    },
+    "weekly_deal_9RXaCH": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "26th Jan - Talric Trainers",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_2.gif",
+        "title": "TALRIC TRAINERS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£16.80</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/talric-trainers",
+        "CustomCode": "TALRICDEAL",
+        "description": "Step out in style for less with the Talric Trainers. Available in Black, Coffee and White, now just £16.80, saving you 44% with code TALRICDEAL."
+      }
+    },
+    "weekly_deal_xk9FpM": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "19th Jan - Cordsome Trousers",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_1.gif",
+        "title": "CORDSOME TROUSERS",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£16.99</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/cordsome-trouser",
+        "CustomCode": "CORDSOMEDEAL",
+        "description": "Upgrade your everyday wardrobe with the Cordsome Trousers. Available in Anthracite, Navy and Sand for just £16.99 with code CORDSOMEDEAL."
+      }
+    },
+    "weekly_deal_XBMhid": {
+      "type": "weekly-deal",
+      "disabled": true,
+      "name": "12th Jan - Matera Textured Knit",
+      "settings": {
+        "image": "shopify://shop_images/Duck-And-Cover-Tile_e1b4ac14-3b34-4f81-9bfb-2dd8d7ee6b6a.gif",
+        "title": "MATERA TEXTURED KNIT",
+        "CustomPrice": "<div class=\"price  price--on-sale \">\n   <div class=\"price-item price-item--sale\">£18</div>\n   <div class=\"price-item price-item--regular\"></div>\n</div>\n<label></label>",
+        "button1": "Get Deal",
+        "url": "shopify://collections/matera-textured-knit",
+        "CustomCode": "KNITDEAL",
+        "description": "The Matera Textured Knit for just £18 with code KNITDEAL. Available in Black, Navy, Grey Marl and Raisin, it's an everyday essential for the colder months."
+      }
+    },
+    "weekly_deal_ixFLRB": {
+      "type": "weekly-deal",
+      "disabled": true,
       "name": "5th Jan - Shemmy Two Quilted Jacket",
       "settings": {
         "image": "shopify://shop_images/Duck-And-Cover-Tile_d0491a8a-e8f5-4c0f-92bc-65dbe9893791.gif",
@@ -483,6 +539,10 @@
     "25bcb4cf-3aa4-4cb5-b78f-4074368db4a6",
     "halo_slideshow_dGbBwi",
     "weekly_deal_JXpkmF",
+    "weekly_deal_9RXaCH",
+    "weekly_deal_xk9FpM",
+    "weekly_deal_XBMhid",
+    "weekly_deal_ixFLRB",
     "weekly_deal_UzKrDd",
     "weekly_deal_G78BRt",
     "weekly_deal_N4cMTQ",
