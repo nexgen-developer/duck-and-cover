@@ -122,8 +122,8 @@
                                     {%- endif -%}
                                 </div>
                             </div>
-                            <div class="item item-first">
-                                {%- if article1 != blank -%}
+                            {%- if article1 != blank -%}
+                                <div class="item item-first">
                                     {% render 'article-card',
                                         article: article1,
                                         media_size: media_size,
@@ -133,155 +133,56 @@
                                         show_date: show_date,
                                         show_summary: show_summary,
                                         show_read_more: show_read_more
-
                                     %}
-                                {%- else -%}
-                                    <div class="blog-item">
-                                        <div class="blog-image">
-                                            <a href="#" class="image">
-                                                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
-                                            </a>
-                                            <div class="blog-content text-{{ blog_text_align }}">
-                                                <h3 class="blog-title">
-                                                    <a href="#">  
-                                                        Article Title
-                                                    </a>
-                                                </h3>
-                                                {%- if show_author or show_date -%}
-                                                    <span class="blog-info">
-                                                        {% if show_author %}Article's Author{% endif %}{% if show_author and show_date %} - {% endif %}{% if show_date %}The timestamp of when the article was published{% endif %}
-                                                    </span>
-                                                {%- endif -%}
-                                                {%- if show_summary -%}
-                                                    <div class="blog-summary">
-                                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tincidunt nunc at eros tempus, ac scelerisque dolor luctus.
-                                                    </div>
-                                                {%- endif -%}
-                                            </div>
-                                        </div>
-                                    </div>
-                                {%- endif -%}
-                            </div>
+                                </div>
+                            {%- endif -%}
                         </div>
-                        <div class="itemWrapper-bottom">
-                            <div class="item">
+                        {%- if article2 != blank or article3 != blank or article4 != blank -%}
+                            <div class="itemWrapper-bottom">
                                 {%- if article2 != blank -%}
-                                    {% render 'article-card',
-                                        article: article2,
-                                        media_size: media_size,
-                                        portrait_aspect_ratio: portrait_aspect_ratio,
-                                        blog_text_align: blog_text_align,
-                                        show_author: show_author,
-                                        show_date: show_date,
-                                        show_summary: show_summary,
-                                        show_read_more: show_read_more
-                                    %}
-                                {%- else -%}
-                                    <div class="blog-item">
-                                        <div class="blog-image">
-                                            <a href="#" class="image">
-                                                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
-                                            </a>
-                                            <div class="blog-content text-{{ blog_text_align }}">
-                                                <h3 class="blog-title">
-                                                    <a href="#">  
-                                                        Article Title
-                                                    </a>
-                                                </h3>
-                                                {%- if show_author or show_date -%}
-                                                    <span class="blog-info">
-                                                        {% if show_author %}Article's Author{% endif %}{% if show_author and show_date %} - {% endif %}{% if show_date %}The timestamp of when the article was published{% endif %}
-                                                    </span>
-                                                {%- endif -%}
-                                                {%- if show_summary -%}
-                                                    <div class="blog-summary">
-                                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tincidunt nunc at eros tempus, ac scelerisque dolor luctus.
-                                                    </div>
-                                                {%- endif -%}
-                                            </div>
-                                        </div>
+                                    <div class="item">
+                                        {% render 'article-card',
+                                            article: article2,
+                                            media_size: media_size,
+                                            portrait_aspect_ratio: portrait_aspect_ratio,
+                                            blog_text_align: blog_text_align,
+                                            show_author: show_author,
+                                            show_date: show_date,
+                                            show_summary: show_summary,
+                                            show_read_more: show_read_more
+                                        %}
                                     </div>
                                 {%- endif -%}
-                            </div>
-                            <div class="item">
                                 {%- if article3 != blank -%}
-                                    {% render 'article-card',
-                                        article: article3,
-                                        media_size: media_size,
-                                        portrait_aspect_ratio: portrait_aspect_ratio,
-                                        blog_text_align: blog_text_align,
-                                        show_author: show_author,
-                                        show_date: show_date,
-                                        show_summary: show_summary,
-                                        show_read_more: show_read_more
-                                    %}
-                                {%- else -%}
-                                    <div class="blog-item">
-                                        <div class="blog-image">
-                                            <a href="#" class="image">
-                                                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
-                                            </a>
-                                            <div class="blog-content text-{{ blog_text_align }}">
-                                                <h3 class="blog-title">
-                                                    <a href="#">  
-                                                        Article Title
-                                                    </a>
-                                                </h3>
-                                                {%- if show_author or show_date -%}
-                                                    <span class="blog-info">
-                                                        {% if show_author %}Article's Author{% endif %}{% if show_author and show_date %} - {% endif %}{% if show_date %}The timestamp of when the article was published{% endif %}
-                                                    </span>
-                                                {%- endif -%}
-                                                {%- if show_summary -%}
-                                                    <div class="blog-summary">
-                                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tincidunt nunc at eros tempus, ac scelerisque dolor luctus.
-                                                    </div>
-                                                {%- endif -%}
-                                            </div>
-                                        </div>
+                                    <div class="item">
+                                        {% render 'article-card',
+                                            article: article3,
+                                            media_size: media_size,
+                                            portrait_aspect_ratio: portrait_aspect_ratio,
+                                            blog_text_align: blog_text_align,
+                                            show_author: show_author,
+                                            show_date: show_date,
+                                            show_summary: show_summary,
+                                            show_read_more: show_read_more
+                                        %}
                                     </div>
                                 {%- endif -%}
-                            </div>
-                            <div class="item">
                                 {%- if article4 != blank -%}
-                                    {% render 'article-card',
-                                        article: article4,
-                                        media_size: media_size,
-                                        portrait_aspect_ratio: portrait_aspect_ratio,
-                                        blog_text_align: blog_text_align,
-                                        show_author: show_author,
-                                        show_date: show_date,
-                                        show_summary: show_summary,
-                                        show_read_more: show_read_more
-                                    %}
-                                {%- else -%}
-                                    <div class="blog-item">
-                                        <div class="blog-image">
-                                            <a href="#" class="image">
-                                                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
-                                            </a>
-                                            <div class="blog-content text-{{ blog_text_align }}">
-                                                <h3 class="blog-title">
-                                                    <a href="#">  
-                                                        Article Title
-                                                    </a>
-                                                </h3>
-                                                {%- if show_author or show_date -%}
-                                                    <span class="blog-info">
-                                                        {% if show_author %}Article's Author{% endif %}{% if show_author and show_date %} - {% endif %}{% if show_date %}The timestamp of when the article was published{% endif %}
-                                                    </span>
-                                                {%- endif -%}
-                                                {%- if show_summary -%}
-                                                    <div class="blog-summary">
-                                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tincidunt nunc at eros tempus, ac scelerisque dolor luctus.
-                                                    </div>
-                                                {%- endif -%}
-                                            </div>
-                                        </div>
+                                    <div class="item">
+                                        {% render 'article-card',
+                                            article: article4,
+                                            media_size: media_size,
+                                            portrait_aspect_ratio: portrait_aspect_ratio,
+                                            blog_text_align: blog_text_align,
+                                            show_author: show_author,
+                                            show_date: show_date,
+                                            show_summary: show_summary,
+                                            show_read_more: show_read_more
+                                        %}
                                     </div>
                                 {%- endif -%}
                             </div>
-                        </div>
+                        {%- endif -%}
                     </div>
                 </div>
             {%- endfor -%}
