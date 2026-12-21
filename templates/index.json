@@ -190,7 +190,6 @@
         "image_RhPDRg": {
           "type": "image",
           "name": "22nd Dec - 25% Off",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/SCROLLER_-_Desktop_4e6b2845-d6ee-436b-acfc-76591e09ce56.jpg",
             "mobile_image": "shopify://shop_images/SCROLLER_-_Mobile_98548498-d125-4b86-9e72-4788f41a5634.jpg",
@@ -238,6 +237,7 @@
         "image_FqN7pT": {
           "type": "image",
           "name": "18th Dec - Last Order",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/SCROLLER_-_Desktop_2de86946-7934-41a7-813d-879b88f32080.jpg",
             "mobile_image": "shopify://shop_images/SCROLLER_-_Mobile_dca6799d-386c-4d4f-83fc-4d77b1362467.jpg",
