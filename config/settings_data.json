@@ -1715,7 +1715,7 @@
           "hot_label_bg": "#FFF993",
           "hot_label_color": "#ffffff",
           "show_announcement_bar": true,
-          "announcement_bar_text": "FREE STANDARD DELIVERY ON ALL ORDERS OVER £40",
+          "announcement_bar_text": "FREE STANDARD DELIVERY ON ORDERS OVER £40",
           "announcement_bar_link": "shopify://pages/delivery",
           "cart_count_background": "#bc1b3b",
           "cart_count_color": "#ffffff",
